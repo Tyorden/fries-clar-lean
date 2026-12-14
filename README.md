@@ -50,6 +50,15 @@ See BUILD_LOG.txt for the commands and their output: `lake build`, the axioms of
 
 E. Bérczi-Kovács and A. Frank, "A network flow approach to a common generalization of Clar and Fries numbers", Discrete Mathematics 347 (2024), article 114145, doi:10.1016/j.disc.2024.114145 (arXiv:2307.03285). The graph is the 11-square polyomino described in the public record doi:10.5281/zenodo.24064869 (cells with lower-left corners (0,0), (1,-2), (1,-1), (1,0), (1,1), (2,0), (3,-2), (3,-1), (3,0), (3,1), (4,0)).
 
+## How to cite
+
+If you use these results or files, please cite both:
+
+- T. S. Orden, "A plane bipartite graph whose only Fries structure is not a Clar structure", Zenodo, 2026. https://doi.org/10.5281/zenodo.24064868 (this link always opens the newest version: the record with the graph, the programs and their outputs; it is not refereed).
+- T. S. Orden, fries-clar-lean (Lean 4 proofs), https://github.com/Tyorden/fries-clar-lean .
+
+A machine-readable form is in `CITATION.cff`.
+
 ## Use of AI
 
 Claude (Anthropic), a large language model, assisted this work under my direction: it wrote and ran the search and checking code, checked the results and the literature, and assisted with the writing throughout; the text is my own and I take full responsibility for it.
